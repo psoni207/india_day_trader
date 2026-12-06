@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.env
+deploy/.env
+
+# Frontend dependencies & build artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Private trading state & keys
+backend/data/*.json
+*.key
+*.pem
+
+# macOS
+.DS_Store
+
+# Temporary state files
+trader/*.tmp*
