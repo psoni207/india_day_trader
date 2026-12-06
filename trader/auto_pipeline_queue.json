@@ -1,0 +1,458 @@
+{
+  "timestamp": "2026-11-06 15:15:57 IST",
+  "status": "SUCCESS",
+  "candidates_scanned": 21,
+  "total_qualified_count": 5,
+  "displayed_count": 5,
+  "trades_taken_today": 2,
+  "proposals": [
+    {
+      "symbol": "BAJFINANCE",
+      "side": "LONG",
+      "setup": "15m ORB Long",
+      "entry_px": 1054.6,
+      "stop_px": 1048.42,
+      "target_px": 1066.96,
+      "qty": 62,
+      "exposure": 65385.2,
+      "est_charges": 69.09,
+      "planned_net_risk": 452.25,
+      "planned_net_reward": 696.49,
+      "mc_win_rate": 25.5,
+      "mc_ev_r": 0.101,
+      "conviction_score": 0.708,
+      "catalyst_verdict": "TECHNICAL_FLOW",
+      "smart_money_sentiment": "NEUTRAL",
+      "fundamental_grade": "GRADE A (INSTITUTIONAL PRIME)",
+      "order_payload": {
+        "status": "PASS",
+        "timestamp": "2026-11-06 15:15:52 IST",
+        "symbol": "BAJFINANCE",
+        "side": "LONG",
+        "entry_px": 1054.6,
+        "stop_px": 1048.42,
+        "target_px": 1066.96,
+        "qty": 62,
+        "total_exposure": 65385.2,
+        "exposure_pct": 65.4,
+        "est_charges": 69.09,
+        "planned_net_risk": 452.25,
+        "planned_net_reward": 696.49,
+        "net_reward_risk_ratio": 1.54,
+        "eod_cutoff": "15:15 IST"
+      },
+      "stages": {
+        "1_orb": {
+          "title": "Stage 1: 15m Opening Range (09:15\u201309:30)",
+          "status": "PASS",
+          "headline": "ORB Range \u20b91048.42 \u2014 \u20b91054.60",
+          "details": "Opening auction boundaries established from 9:15-9:30 candles."
+        },
+        "2_trigger": {
+          "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+          "status": "PASS",
+          "headline": "LONG Breakout Verified",
+          "details": "Price \u20b91054.60 confirms LONG bias above VWAP \u20b91054.60."
+        },
+        "3_volume": {
+          "title": "Stage 3: Volume Surge (RVOL)",
+          "status": "PASS",
+          "headline": "RVOL 1.26x (Threshold \u2265 1.10x)",
+          "details": "Institutional volume surge confirms authentic expansion."
+        },
+        "4_regime": {
+          "title": "Stage 4: Macro Regime & India VIX",
+          "status": "PASS",
+          "headline": "Regime: PASS | India VIX: 14.5",
+          "details": "NIFTY trend and volatility parameters support entry."
+        },
+        "5_earnings": {
+          "title": "Stage 5: 48h Earnings & Catalyst Lockout",
+          "status": "PASS",
+          "headline": "Status: TECHNICAL_FLOW",
+          "details": "No quarterly earnings announcements or high-risk board meetings within 48h."
+        },
+        "6_monte_carlo": {
+          "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+          "status": "PASS",
+          "headline": "Win Rate: 25.5% | Expected Value: +0.101 R",
+          "details": "10,000 empirical price path simulations verify positive statistical edge."
+        },
+        "7_sizer": {
+          "title": "Stage 7: Friction-Aware Position Sizer",
+          "status": "PASS",
+          "headline": "Sized: 62 shares (\u20b965,385 Exp)",
+          "details": "All-in Risk: \u20b9452.25 (incl. \u20b969.09 Zerodha statutory fees)."
+        }
+      },
+      "rank": 1,
+      "within_daily_limit": true
+    },
+    {
+      "symbol": "AXISBANK",
+      "side": "LONG",
+      "setup": "15m ORB Long",
+      "entry_px": 1293.1,
+      "stop_px": 1280.7,
+      "target_px": 1317.9,
+      "qty": 31,
+      "exposure": 40086.1,
+      "est_charges": 42.26,
+      "planned_net_risk": 426.66,
+      "planned_net_reward": 725.8,
+      "mc_win_rate": 6.1,
+      "mc_ev_r": 0.175,
+      "conviction_score": 0.479,
+      "catalyst_verdict": "CONFIRMED_CATALYST",
+      "smart_money_sentiment": "NEUTRAL",
+      "fundamental_grade": "GRADE A (INSTITUTIONAL PRIME)",
+      "order_payload": {
+        "status": "PASS",
+        "timestamp": "2026-11-06 15:15:42 IST",
+        "symbol": "AXISBANK",
+        "side": "LONG",
+        "entry_px": 1293.1,
+        "stop_px": 1280.7,
+        "target_px": 1317.9,
+        "qty": 31,
+        "total_exposure": 40086.1,
+        "exposure_pct": 40.1,
+        "est_charges": 42.26,
+        "planned_net_risk": 426.66,
+        "planned_net_reward": 725.8,
+        "net_reward_risk_ratio": 1.7,
+        "eod_cutoff": "15:15 IST"
+      },
+      "stages": {
+        "1_orb": {
+          "title": "Stage 1: 15m Opening Range (09:15\u201309:30)",
+          "status": "PASS",
+          "headline": "ORB Range \u20b91280.70 \u2014 \u20b91293.10",
+          "details": "Opening auction boundaries established from 9:15-9:30 candles."
+        },
+        "2_trigger": {
+          "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+          "status": "PASS",
+          "headline": "LONG Breakout Verified",
+          "details": "Price \u20b91293.10 confirms LONG bias above VWAP \u20b91293.10."
+        },
+        "3_volume": {
+          "title": "Stage 3: Volume Surge (RVOL)",
+          "status": "PASS",
+          "headline": "RVOL 3.34x (Threshold \u2265 1.10x)",
+          "details": "Institutional volume surge confirms authentic expansion."
+        },
+        "4_regime": {
+          "title": "Stage 4: Macro Regime & India VIX",
+          "status": "PASS",
+          "headline": "Regime: PASS | India VIX: 14.5",
+          "details": "NIFTY trend and volatility parameters support entry."
+        },
+        "5_earnings": {
+          "title": "Stage 5: 48h Earnings & Catalyst Lockout",
+          "status": "PASS",
+          "headline": "Status: CONFIRMED_CATALYST",
+          "details": "No quarterly earnings announcements or high-risk board meetings within 48h."
+        },
+        "6_monte_carlo": {
+          "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+          "status": "PASS",
+          "headline": "Win Rate: 6.1% | Expected Value: +0.175 R",
+          "details": "10,000 empirical price path simulations verify positive statistical edge."
+        },
+        "7_sizer": {
+          "title": "Stage 7: Friction-Aware Position Sizer",
+          "status": "PASS",
+          "headline": "Sized: 31 shares (\u20b940,086 Exp)",
+          "details": "All-in Risk: \u20b9426.66 (incl. \u20b942.26 Zerodha statutory fees)."
+        }
+      },
+      "rank": 2,
+      "within_daily_limit": true
+    },
+    {
+      "symbol": "HDFCBANK",
+      "side": "LONG",
+      "setup": "VWAP Pullback Long",
+      "entry_px": 771.45,
+      "stop_px": 767.73,
+      "target_px": 778.89,
+      "qty": 103,
+      "exposure": 79459.35,
+      "est_charges": 75.1,
+      "planned_net_risk": 458.26,
+      "planned_net_reward": 690.9,
+      "mc_win_rate": 22.0,
+      "mc_ev_r": 0.012,
+      "conviction_score": 0.334,
+      "catalyst_verdict": "TECHNICAL_FLOW",
+      "smart_money_sentiment": "NEUTRAL",
+      "fundamental_grade": "GRADE A (INSTITUTIONAL PRIME)",
+      "order_payload": {
+        "status": "PASS",
+        "timestamp": "2026-11-06 15:15:57 IST",
+        "symbol": "HDFCBANK",
+        "side": "LONG",
+        "entry_px": 771.45,
+        "stop_px": 767.73,
+        "target_px": 778.89,
+        "qty": 103,
+        "total_exposure": 79459.35,
+        "exposure_pct": 79.5,
+        "est_charges": 75.1,
+        "planned_net_risk": 458.26,
+        "planned_net_reward": 690.9,
+        "net_reward_risk_ratio": 1.51,
+        "eod_cutoff": "15:15 IST"
+      },
+      "stages": {
+        "1_orb": {
+          "title": "Stage 1: 15m Opening Range (09:15\u201309:30)",
+          "status": "PASS",
+          "headline": "ORB Range \u20b9767.73 \u2014 \u20b9771.45",
+          "details": "Opening auction boundaries established from 9:15-9:30 candles."
+        },
+        "2_trigger": {
+          "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+          "status": "PASS",
+          "headline": "LONG Breakout Verified",
+          "details": "Price \u20b9771.45 confirms LONG bias above VWAP \u20b9771.45."
+        },
+        "3_volume": {
+          "title": "Stage 3: Volume Surge (RVOL)",
+          "status": "PASS",
+          "headline": "RVOL 0.75x (Threshold \u2265 1.10x)",
+          "details": "Institutional volume surge confirms authentic expansion."
+        },
+        "4_regime": {
+          "title": "Stage 4: Macro Regime & India VIX",
+          "status": "PASS",
+          "headline": "Regime: PASS | India VIX: 14.5",
+          "details": "NIFTY trend and volatility parameters support entry."
+        },
+        "5_earnings": {
+          "title": "Stage 5: 48h Earnings & Catalyst Lockout",
+          "status": "PASS",
+          "headline": "Status: TECHNICAL_FLOW",
+          "details": "No quarterly earnings announcements or high-risk board meetings within 48h."
+        },
+        "6_monte_carlo": {
+          "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+          "status": "PASS",
+          "headline": "Win Rate: 22.0% | Expected Value: +0.012 R",
+          "details": "10,000 empirical price path simulations verify positive statistical edge."
+        },
+        "7_sizer": {
+          "title": "Stage 7: Friction-Aware Position Sizer",
+          "status": "PASS",
+          "headline": "Sized: 103 shares (\u20b979,459 Exp)",
+          "details": "All-in Risk: \u20b9458.26 (incl. \u20b975.1 Zerodha statutory fees)."
+        }
+      },
+      "rank": 3,
+      "within_daily_limit": true
+    },
+    {
+      "symbol": "BEL",
+      "side": "LONG",
+      "setup": "VWAP Pullback Long",
+      "entry_px": 388.45,
+      "stop_px": 385.0,
+      "target_px": 395.35,
+      "qty": 111,
+      "exposure": 43117.95,
+      "est_charges": 45.48,
+      "planned_net_risk": 428.43,
+      "planned_net_reward": 719.69,
+      "mc_win_rate": 6.0,
+      "mc_ev_r": 0.035,
+      "conviction_score": 0.083,
+      "catalyst_verdict": "TECHNICAL_FLOW",
+      "smart_money_sentiment": "NEUTRAL",
+      "fundamental_grade": "GRADE A (INSTITUTIONAL PRIME)",
+      "order_payload": {
+        "status": "PASS",
+        "timestamp": "2026-11-06 15:15:32 IST",
+        "symbol": "BEL",
+        "side": "LONG",
+        "entry_px": 388.45,
+        "stop_px": 385.0,
+        "target_px": 395.35,
+        "qty": 111,
+        "total_exposure": 43117.95,
+        "exposure_pct": 43.1,
+        "est_charges": 45.48,
+        "planned_net_risk": 428.43,
+        "planned_net_reward": 719.69,
+        "net_reward_risk_ratio": 1.68,
+        "eod_cutoff": "15:15 IST"
+      },
+      "stages": {
+        "1_orb": {
+          "title": "Stage 1: 15m Opening Range (09:15\u201309:30)",
+          "status": "PASS",
+          "headline": "ORB Range \u20b9385.00 \u2014 \u20b9388.45",
+          "details": "Opening auction boundaries established from 9:15-9:30 candles."
+        },
+        "2_trigger": {
+          "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+          "status": "PASS",
+          "headline": "LONG Breakout Verified",
+          "details": "Price \u20b9388.45 confirms LONG bias above VWAP \u20b9388.45."
+        },
+        "3_volume": {
+          "title": "Stage 3: Volume Surge (RVOL)",
+          "status": "PASS",
+          "headline": "RVOL 0.67x (Threshold \u2265 1.10x)",
+          "details": "Institutional volume surge confirms authentic expansion."
+        },
+        "4_regime": {
+          "title": "Stage 4: Macro Regime & India VIX",
+          "status": "PASS",
+          "headline": "Regime: PASS | India VIX: 14.5",
+          "details": "NIFTY trend and volatility parameters support entry."
+        },
+        "5_earnings": {
+          "title": "Stage 5: 48h Earnings & Catalyst Lockout",
+          "status": "PASS",
+          "headline": "Status: TECHNICAL_FLOW",
+          "details": "No quarterly earnings announcements or high-risk board meetings within 48h."
+        },
+        "6_monte_carlo": {
+          "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+          "status": "PASS",
+          "headline": "Win Rate: 6.0% | Expected Value: +0.035 R",
+          "details": "10,000 empirical price path simulations verify positive statistical edge."
+        },
+        "7_sizer": {
+          "title": "Stage 7: Friction-Aware Position Sizer",
+          "status": "PASS",
+          "headline": "Sized: 111 shares (\u20b943,118 Exp)",
+          "details": "All-in Risk: \u20b9428.43 (incl. \u20b945.48 Zerodha statutory fees)."
+        }
+      },
+      "rank": 4,
+      "within_daily_limit": true
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "side": "LONG",
+      "setup": "VWAP Pullback Long",
+      "entry_px": 1333.2,
+      "stop_px": 1319.84,
+      "target_px": 1359.92,
+      "qty": 28,
+      "exposure": 37329.6,
+      "est_charges": 39.35,
+      "planned_net_risk": 413.43,
+      "planned_net_reward": 708.09,
+      "mc_win_rate": 5.9,
+      "mc_ev_r": 0.074,
+      "conviction_score": 0.057,
+      "catalyst_verdict": "CONFIRMED_CATALYST",
+      "smart_money_sentiment": "NEUTRAL",
+      "fundamental_grade": "GRADE A (INSTITUTIONAL PRIME)",
+      "order_payload": {
+        "status": "PASS",
+        "timestamp": "2026-11-06 15:15:49 IST",
+        "symbol": "JSWSTEEL",
+        "side": "LONG",
+        "entry_px": 1333.2,
+        "stop_px": 1319.84,
+        "target_px": 1359.92,
+        "qty": 28,
+        "total_exposure": 37329.6,
+        "exposure_pct": 37.3,
+        "est_charges": 39.35,
+        "planned_net_risk": 413.43,
+        "planned_net_reward": 708.09,
+        "net_reward_risk_ratio": 1.71,
+        "eod_cutoff": "15:15 IST"
+      },
+      "stages": {
+        "1_orb": {
+          "title": "Stage 1: 15m Opening Range (09:15\u201309:30)",
+          "status": "PASS",
+          "headline": "ORB Range \u20b91319.84 \u2014 \u20b91333.20",
+          "details": "Opening auction boundaries established from 9:15-9:30 candles."
+        },
+        "2_trigger": {
+          "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+          "status": "PASS",
+          "headline": "LONG Breakout Verified",
+          "details": "Price \u20b91333.20 confirms LONG bias above VWAP \u20b91333.20."
+        },
+        "3_volume": {
+          "title": "Stage 3: Volume Surge (RVOL)",
+          "status": "PASS",
+          "headline": "RVOL 0.45x (Threshold \u2265 1.10x)",
+          "details": "Institutional volume surge confirms authentic expansion."
+        },
+        "4_regime": {
+          "title": "Stage 4: Macro Regime & India VIX",
+          "status": "PASS",
+          "headline": "Regime: PASS | India VIX: 14.5",
+          "details": "NIFTY trend and volatility parameters support entry."
+        },
+        "5_earnings": {
+          "title": "Stage 5: 48h Earnings & Catalyst Lockout",
+          "status": "PASS",
+          "headline": "Status: CONFIRMED_CATALYST",
+          "details": "No quarterly earnings announcements or high-risk board meetings within 48h."
+        },
+        "6_monte_carlo": {
+          "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+          "status": "PASS",
+          "headline": "Win Rate: 5.9% | Expected Value: +0.074 R",
+          "details": "10,000 empirical price path simulations verify positive statistical edge."
+        },
+        "7_sizer": {
+          "title": "Stage 7: Friction-Aware Position Sizer",
+          "status": "PASS",
+          "headline": "Sized: 28 shares (\u20b937,330 Exp)",
+          "details": "All-in Risk: \u20b9413.43 (incl. \u20b939.35 Zerodha statutory fees)."
+        }
+      },
+      "rank": 5,
+      "within_daily_limit": true
+    }
+  ],
+  "all_qualified_symbols": [
+    "BAJFINANCE",
+    "AXISBANK",
+    "HDFCBANK",
+    "BEL",
+    "JSWSTEEL"
+  ],
+  "auto_executed_count": 0,
+  "auto_executed_orders": [],
+  "logs": [
+    "Trades executed today: 2 orders.",
+    "Checking India VIX and NIFTY 50 Market Regime (Today's Executions: 2)...",
+    "Scanning liquid universe for 15m ORB and VWAP setups...",
+    "Found 21 potential candidates. Filtering through guards...",
+    "\u274c TRENT: Time Machine EV is negative (-0.081 R). Skipped.",
+    "\u274c DIXON BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u274c BHARTIARTL (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c TATASTEEL BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u2705 BEL (LONG) PASSED ALL GATES! Conviction: 0.083 | Sized: 111 shares | EV: +0.035 R",
+    "\u274c VEDL BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u274c MARUTI (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c HAL (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c ADANIENT (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c HINDALCO BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u274c RELIANCE BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u274c WIPRO (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c LT: Time Machine EV is negative (-0.033 R). Skipped.",
+    "\u274c TATAPOWER (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u2705 AXISBANK (LONG) PASSED ALL GATES! Conviction: 0.479 | Sized: 31 shares | EV: +0.175 R",
+    "\u274c COALINDIA: Time Machine EV is negative (-0.071 R). Skipped.",
+    "\u2705 JSWSTEEL (LONG) PASSED ALL GATES! Conviction: 0.057 | Sized: 28 shares | EV: +0.074 R",
+    "\u2705 BAJFINANCE (LONG) PASSED ALL GATES! Conviction: 0.708 | Sized: 62 shares | EV: +0.101 R",
+    "\u274c INFY (SHORT) BLOCKED by Market Regime: Market tailwind: NIFTY up +7.39% above intraday EMA20. Shorts suppressed.",
+    "\u274c SBIN BLOCKED by Catalyst Guard: Earnings/Results within 48h.",
+    "\u2705 HDFCBANK (LONG) PASSED ALL GATES! Conviction: 0.334 | Sized: 103 shares | EV: +0.012 R",
+    "Total 5 stocks qualified through all 7 gates. Displaying top 5 ranked candidates.",
+    "MARKET CLOSED GUARD: Market is currently CLOSED (After Market Hours (15:15 IST) \u2014 Closed at 15:15 IST). Live trade execution paused. Setups preserved for observation & next-day planning."
+  ]
+}

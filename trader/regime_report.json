@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-11-07 00:39:35 IST",
+  "candidate_side": "LONG",
+  "verdict": "PASS",
+  "is_safe": true,
+  "reason": "Market aligned: NIFTY +0.00%, VIX 14.50.",
+  "metrics": {
+    "India VIX": 14.5,
+    "VIX Change (%)": "+0.00%",
+    "NIFTY 50 (LTP)": 24500.0,
+    "NIFTY Day Change (%)": "+0.00%",
+    "NIFTY Trend": "NEUTRAL",
+    "BANK NIFTY Day Change (%)": "+0.00%"
+  }
+}

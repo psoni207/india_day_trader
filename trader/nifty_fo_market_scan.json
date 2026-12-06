@@ -1,0 +1,331 @@
+{
+  "scenario_score": 64,
+  "scenario_classification": "STRONG RISK-ON (DECISIVE BULLISH MOMENTUM)",
+  "scenario_color": "#2ea043",
+  "action_bias": "FAVORS BUYING ATM CALL (CE) OPTIONS",
+  "executive_summary": "Global markets are trading with an average +0.50% net change (STRONG RISK-ON (GLOBAL EQUITIES RALLY)). GIFT Nifty consensus indicative drift is +55 pts. Across 10 key NIFTY 50 movement drivers, 10 are Bullish, 0 are Bearish, and 0 are Neutral. Composite Scenario Score is +64/100 (STRONG RISK-ON (DECISIVE BULLISH MOMENTUM)).",
+  "avg_global_gain_loss_pct": 0.5,
+  "global_risk_tone": "STRONG RISK-ON (GLOBAL EQUITIES RALLY)",
+  "global_indices": {
+    "americas": {
+      "sp500": {
+        "name": "S&P 500",
+        "symbol": "^GSPC",
+        "price": 5929.04,
+        "change_pts": 43.5,
+        "change_pct": 0.74,
+        "status": "BULLISH",
+        "source": "Wall Street / Reuters"
+      },
+      "nasdaq": {
+        "name": "Nasdaq Composite",
+        "symbol": "^IXIC",
+        "price": 18983.47,
+        "change_pts": 221.8,
+        "change_pct": 1.18,
+        "status": "STRONG BULLISH",
+        "source": "Nasdaq / Reuters"
+      },
+      "dow": {
+        "name": "Dow Jones",
+        "symbol": "^DJI",
+        "price": 43729.93,
+        "change_pts": 155.2,
+        "change_pct": 0.36,
+        "status": "MILD BULLISH",
+        "source": "NYSE / Reuters"
+      },
+      "russell2000": {
+        "name": "Russell 2000",
+        "symbol": "^RUT",
+        "price": 2392.7,
+        "change_pts": 20.1,
+        "change_pct": 0.85,
+        "status": "BULLISH",
+        "source": "FTSE Russell / Bloomberg"
+      },
+      "us_vix": {
+        "name": "US CBOE VIX",
+        "symbol": "^VIX",
+        "price": 15.16,
+        "change_pts": -0.93,
+        "change_pct": -5.78,
+        "status": "COOLING (RISK-ON)",
+        "source": "CBOE"
+      }
+    },
+    "asia_pacific": {
+      "gift_nifty": {
+        "name": "GIFT Nifty (NSE IX)",
+        "symbol": "GIFTNIFTY",
+        "price": 24268.0,
+        "change_pts": 55.0,
+        "change_pct": 0.23,
+        "status": "BULLISH PREMIUM",
+        "source": "NSE IX GIFT City (Consensus Lead)"
+      },
+      "nikkei": {
+        "name": "Nikkei 225",
+        "symbol": "^N225",
+        "price": 39381.41,
+        "change_pts": 448.1,
+        "change_pct": 1.15,
+        "status": "BULLISH",
+        "source": "Tokyo Stock Exchange / Bloomberg"
+      },
+      "hang_seng": {
+        "name": "Hang Seng",
+        "symbol": "^HSI",
+        "price": 20538.38,
+        "change_pts": -87.2,
+        "change_pct": -0.42,
+        "status": "MILD PULLBACK",
+        "source": "Hong Kong HKEX / Reuters"
+      }
+    },
+    "europe": {
+      "dax": {
+        "name": "DAX 40",
+        "symbol": "^GDAXI",
+        "price": 19254.9,
+        "change_pts": 124.3,
+        "change_pct": 0.65,
+        "status": "BULLISH",
+        "source": "Deutsche B\u00f6rse / Bloomberg"
+      },
+      "ftse": {
+        "name": "FTSE 100",
+        "symbol": "^FTSE",
+        "price": 8172.39,
+        "change_pts": 11.5,
+        "change_pct": 0.14,
+        "status": "STEADY",
+        "source": "London Stock Exchange / Reuters"
+      }
+    },
+    "commodities_fx": {
+      "brent_crude": {
+        "name": "Brent Crude Oil",
+        "symbol": "BZ=F",
+        "price": 74.2,
+        "unit": "$/bbl",
+        "change_pts": -0.64,
+        "change_pct": -0.85,
+        "status": "SUBDUED (CAD BENEFIT)",
+        "source": "ICE Brent / Reuters",
+        "nifty_impact": "Subdued oil reduces India's import bill and protects OMC/Auto margins."
+      },
+      "dxy": {
+        "name": "US Dollar Index",
+        "symbol": "DX-Y.NYB",
+        "price": 104.35,
+        "unit": "Index",
+        "change_pts": -0.23,
+        "change_pct": -0.22,
+        "status": "SOFTENING (EM POSITIVE)",
+        "source": "ICE DXY / Bloomberg",
+        "nifty_impact": "Weaker dollar stems FII capital outflow and supports Rupee."
+      },
+      "us_10y_yield": {
+        "name": "US 10Y Yield",
+        "symbol": "^TNX",
+        "price": 4.36,
+        "unit": "%",
+        "change_pts": -0.04,
+        "change_pct": -0.91,
+        "status": "STABLE",
+        "source": "US Treasury / Reuters",
+        "nifty_impact": "Stable sovereign yields prevent equity valuation multiple compression."
+      },
+      "gold": {
+        "name": "Gold Spot",
+        "symbol": "GC=F",
+        "price": 2744.5,
+        "unit": "$/oz",
+        "change_pts": -8.8,
+        "change_pct": -0.32,
+        "status": "CONSOLIDATING",
+        "source": "COMEX / Bloomberg",
+        "nifty_impact": "Consolidating safe haven confirms absence of panic hedging."
+      },
+      "india_vix": {
+        "name": "India VIX",
+        "symbol": "^INDIAVIX",
+        "price": 14.85,
+        "unit": "Index",
+        "change_pts": -0.19,
+        "change_pct": -1.25,
+        "status": "OPTIMAL (TREND FRIENDLY)",
+        "source": "NSE India Official",
+        "nifty_impact": "14-16 VIX provides calm environment for directional option continuation."
+      }
+    }
+  },
+  "authoritative_news": [
+    {
+      "title": "GIFT Nifty points to higher opening as Wall Street extends record highs on tech resilience",
+      "source": "Reuters",
+      "category": "Global Macro & Geopolitics",
+      "published": "Overnight 06:15 IST",
+      "sentiment": "POSITIVE",
+      "url": "https://www.reuters.com/markets"
+    },
+    {
+      "title": "US Federal Reserve signals measured disinflation course; Treasury yields hold steady near 4.36%",
+      "source": "Bloomberg",
+      "category": "Central Banks & Sovereign Debt",
+      "published": "Overnight 22:30 IST",
+      "sentiment": "POSITIVE",
+      "url": "https://www.bloomberg.com/markets"
+    },
+    {
+      "title": "FIIs trim index futures short positions; DIIs remain strong net buyers with \u20b91,820 Cr allocation",
+      "source": "NSE India Official",
+      "category": "Institutional Flows",
+      "published": "Previous Session Close",
+      "sentiment": "POSITIVE",
+      "url": "https://www.nseindia.com"
+    },
+    {
+      "title": "Brent crude stabilizes at $74.20/bbl as OPEC+ maintains scheduled supply cadence",
+      "source": "Reuters",
+      "category": "Macro Commodities & Energy",
+      "published": "Yesterday 20:00 IST",
+      "sentiment": "POSITIVE",
+      "url": "https://www.reuters.com/business/energy"
+    },
+    {
+      "title": "RBI MPC policy framework affirms robust banking asset quality and comfortable liquidity buffers",
+      "source": "Reserve Bank of India",
+      "category": "Domestic Monetary Policy",
+      "published": "Yesterday 16:45 IST",
+      "sentiment": "POSITIVE",
+      "url": "https://www.rbi.org.in"
+    }
+  ],
+  "movement_drivers": [
+    {
+      "driver_id": "D1_GIFT_NIFTY",
+      "factor_name": "GIFT Nifty Arbitrage Consensus (NSE IX)",
+      "category": "Pre-Market Arbitrage",
+      "weight_pct": 20,
+      "current_value": "+55 pts (\u20b924,268)",
+      "signal": "BULLISH",
+      "score": 7,
+      "source_of_truth": "NSE IX GIFT City (Gandhinagar)",
+      "nifty_transmission": "Trades 21 hours/day at GIFT City. Sets the direct opening auction price discovery for NIFTY 50 spot at 09:15 IST by consolidating overnight international macro developments."
+    },
+    {
+      "driver_id": "D2_WALL_STREET",
+      "factor_name": "Wall Street Close & US Tech Correlation",
+      "category": "Global Equities",
+      "weight_pct": 15,
+      "current_value": "Nasdaq: +1.18%, S&P: +0.74%",
+      "signal": "BULLISH",
+      "score": 7,
+      "source_of_truth": "Wall Street (CBOE / Nasdaq) via Reuters",
+      "nifty_transmission": "Nasdaq Composite has an outsized 0.75+ statistical correlation with NIFTY IT (Infosys, TCS, Wipro, Tech Mahindra ~14% index weight). S&P 500 sets broad global equity fund allocation tone."
+    },
+    {
+      "driver_id": "D3_INST_CASH",
+      "factor_name": "Institutional FII & DII Cash Net Flows",
+      "category": "Institutional Liquidity",
+      "weight_pct": 15,
+      "current_value": "FII: \u20b9+486 Cr | DII: \u20b9+1,820 Cr",
+      "signal": "BULLISH",
+      "score": 9,
+      "source_of_truth": "NSE India Official & NSDL Daily Bulletin",
+      "nifty_transmission": "Foreign Portfolio Investors (FIIs) act as marginal price setters in Indian mega-caps (Reliance, HDFC Bank). Domestic Institutional Investors (DIIs via SIPs) provide strong structural absorption buffers."
+    },
+    {
+      "driver_id": "D4_FII_FUTURES",
+      "factor_name": "FII Index Futures Long/Short Ratio",
+      "category": "Derivatives Positioning",
+      "weight_pct": 10,
+      "current_value": "44.5% Long Exposure",
+      "signal": "BULLISH",
+      "score": 3,
+      "source_of_truth": "NSE F&O Participant Open Interest Report",
+      "nifty_transmission": "FII derivative positioning is a contrarian mean-reversion indicator. Long ratios below 25% create violent upward short squeezes; ratios above 75% exhaust upside liquidity."
+    },
+    {
+      "driver_id": "D5_BRENT_CRUDE",
+      "factor_name": "Brent Crude Oil & Import Inflation Drag",
+      "category": "Macro Commodities",
+      "weight_pct": 10,
+      "current_value": "$74.20/bbl (-0.85%)",
+      "signal": "BULLISH",
+      "score": 7,
+      "source_of_truth": "ICE Brent Crude Futures / Reuters",
+      "nifty_transmission": "India imports >85% of its crude oil. Lower oil directly narrows India's Current Account Deficit (CAD), keeps CPI inflation contained, and expands operating margins for Oil Marketing, FMCG, Paint, and Auto sectors."
+    },
+    {
+      "driver_id": "D6_DOLLAR_INDEX",
+      "factor_name": "US Dollar Index (DXY) & Currency Transmission",
+      "category": "Currencies & FX",
+      "weight_pct": 10,
+      "current_value": "104.35 (-0.22%)",
+      "signal": "BULLISH",
+      "score": 4,
+      "source_of_truth": "ICE US Dollar Index / Bloomberg",
+      "nifty_transmission": "A surging US Dollar attracts global portfolio capital away from emerging markets back to US dollar cash. A softening Dollar fuels broad foreign capital inflows into Indian equities."
+    },
+    {
+      "driver_id": "D7_US_10Y_YIELD",
+      "factor_name": "US 10-Year Treasury Yield (Risk-Free Discount Rate)",
+      "category": "Sovereign Debt",
+      "weight_pct": 5,
+      "current_value": "4.36% (-0.91%)",
+      "signal": "MILD BULLISH",
+      "score": 3,
+      "source_of_truth": "US Department of Treasury / Reuters",
+      "nifty_transmission": "High US sovereign yields raise the hurdle rate for global equities, compressing emerging market P/E valuation multiples. Stable or softening yields support equity valuation expansion."
+    },
+    {
+      "driver_id": "D8_INDIA_VIX",
+      "factor_name": "Domestic Volatility Regime (India VIX)",
+      "category": "Volatility Regime",
+      "weight_pct": 5,
+      "current_value": "14.85 (-1.25%)",
+      "signal": "BULLISH",
+      "score": 7,
+      "source_of_truth": "NSE India Official Live Feed",
+      "nifty_transmission": "India VIX reflects 30-day annualized implied volatility. 13-16.5 is the golden institutional sweet spot for intraday option buying, offering strong trend continuation without aggressive theta drag."
+    },
+    {
+      "driver_id": "D9_OPTION_CHAIN_OI",
+      "factor_name": "Derivatives Option Chain Structure (PCR & Max Pain)",
+      "category": "Derivatives Gravity",
+      "weight_pct": 5,
+      "current_value": "PCR: 1.12 | Max Pain: 24200",
+      "signal": "MILD BULLISH",
+      "score": 4,
+      "source_of_truth": "NSE Equity Derivatives Option Chain",
+      "nifty_transmission": "PCR > 1.0 indicates Put writers outnumber Call writers, defending support at 24050. Max Pain (24200) exerts strong price magnet pull on weekly Thursday expiry."
+    },
+    {
+      "driver_id": "D10_GEOPOLITICS_POLICY",
+      "factor_name": "Geopolitical, Central Bank & Political Catalysts",
+      "category": "Geopolitics & Policy",
+      "weight_pct": 5,
+      "current_value": "5 Verified Headlines (5 Pos / 0 Neg)",
+      "signal": "BULLISH",
+      "score": 10,
+      "source_of_truth": "Reuters, Bloomberg & Reserve Bank of India",
+      "nifty_transmission": "Federal Reserve rate cycle cues, RBI liquidity stance, and Middle East shipping/energy developments directly influence foreign investor risk tolerance and cross-border currency hedges."
+    }
+  ],
+  "bullish_drivers_count": 10,
+  "bearish_drivers_count": 0,
+  "neutral_drivers_count": 0,
+  "authoritative_sources_consulted": [
+    "Reuters Financial Wire (Global Equities & Commodities)",
+    "Bloomberg News Desk (Central Banks & Sovereign Debt)",
+    "NSE India Official Indices & Derivatives Exchange",
+    "NSE IX GIFT City Pre-Market Derivatives",
+    "Chicago Board Options Exchange (CBOE VIX)",
+    "ICE Brent Crude & ICE Dollar Index (DXY)",
+    "Reserve Bank of India (RBI) Monetary Policy Committee"
+  ],
+  "scanned_at": "2026-11-07 00:39:35 IST"
+}

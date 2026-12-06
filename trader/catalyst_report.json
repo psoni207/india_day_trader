@@ -1,0 +1,10 @@
+{
+  "symbol": "RELIANCE",
+  "timestamp": "2026-11-07 00:39:35 IST",
+  "verdict": "TECHNICAL_FLOW",
+  "is_safe_to_trade": true,
+  "reason": "No major news event found. Move appears to be pure technical order flow.",
+  "headlines_inspected": [],
+  "positive_catalysts": [],
+  "risk_flags": []
+}

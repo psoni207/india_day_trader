@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-11-07 00:39:35 IST",
+  "symbol": "RELIANCE",
+  "side": "LONG",
+  "entry_px": 1000.0,
+  "stop_px": 990.0,
+  "target_px": 1020.0,
+  "qty": 38,
+  "total_exposure": 38000.0,
+  "exposure_pct": 38.0,
+  "est_charges": 40.05,
+  "planned_net_risk": 420.05,
+  "planned_net_reward": 719.22,
+  "net_reward_risk_ratio": 1.71,
+  "eod_cutoff": "15:15 IST"
+}

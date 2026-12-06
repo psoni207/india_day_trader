@@ -1,0 +1,35 @@
+{
+  "sync_interval_sec": 5,
+  "gold": {
+    "enabled": true,
+    "auto_execute": false,
+    "lot_size": 0.02,
+    "max_risk_usd": 4.0,
+    "stop_distance_usd": 2.0,
+    "tp1_distance_usd": 3.2,
+    "tp2_distance_usd": 5.5,
+    "timeframe": "1m"
+  },
+  "bitcoin": {
+    "enabled": true,
+    "auto_execute": false,
+    "lot_size": 0.05,
+    "max_risk_usd": 8.0,
+    "stop_distance_usd": 150.0,
+    "tp1_distance_usd": 220.0,
+    "tp2_distance_usd": 400.0,
+    "timeframe": "1m"
+  },
+  "nifty": {
+    "enabled": true,
+    "auto_execute": false,
+    "lot_size": 65,
+    "num_lots": 1,
+    "max_risk_inr": 650.0,
+    "target_profit_inr": 1200.0,
+    "option_sl_pts": 8.0,
+    "option_tp1_pts": 12.0,
+    "option_tp2_pts": 20.0,
+    "timeframe": "5m"
+  }
+}

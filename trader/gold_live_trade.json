@@ -1,0 +1,21 @@
+{
+  "status": "WAITING_FOR_SIGNAL",
+  "last_closed_trade": {
+    "trade_id": "XM-GOLD-014",
+    "symbol": "XAUUSD",
+    "side": "LONG",
+    "lots": 0.01,
+    "oz": 1.0,
+    "entry_px": 4065.51,
+    "exit_px": 4056.36,
+    "entry_time": "2026-11-07 00:17:03 IST",
+    "exit_time": "2026-11-07 01:16:04 IST",
+    "margin_used_usd": 40.66,
+    "net_pnl_usd": -9.45,
+    "net_pnl_inr": -826.87,
+    "return_on_margin_pct": -23.2,
+    "exit_reason": "STOP_LOSS_HIT",
+    "notes": "Auto-Momentum Confirmation: Confirmed Bullish Ribbon (EMA 9 > 21) + Above VWAP ($4042.3) + ATR $2.73 clears spread."
+  },
+  "cooldown_until": "2026-11-07 01:19:04 IST"
+}

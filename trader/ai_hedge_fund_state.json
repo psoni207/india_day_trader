@@ -1,0 +1,177 @@
+{
+  "timestamp": "2026-11-05 13:14:56 IST",
+  "symbol": "RELIANCE",
+  "asset_class": "NSE_EQUITY_MIS",
+  "dossier": {
+    "symbol": "RELIANCE",
+    "asset_class": "NSE_EQUITY_MIS",
+    "ltp": 1000.0,
+    "chg_24h_pct": 0.0,
+    "atr": 15.0,
+    "rsi": 52.0,
+    "vwap": 1000.0,
+    "rvol": 1.2,
+    "trend_status": "ABOVE_VWAP_BULLISH",
+    "fundamental_grade": "UNKNOWN",
+    "pe_ratio": "N/A",
+    "operating_margin": "N/A",
+    "debt_to_equity": "N/A",
+    "piotroski_score": "N/A",
+    "catalyst_status": "TECHNICAL_FLOW",
+    "catalyst_notes": "No corporate earnings lockout scheduled.",
+    "smart_money_sentiment": "NEUTRAL",
+    "smart_money_details": "Normal retail and institutional trading mix.",
+    "macro_vix": 14.5,
+    "macro_regime": "PASS",
+    "leverage_spec": "5x MIS (15:15 IST Auto-Square-off)"
+  },
+  "analysts": [
+    {
+      "agent": "Market / Macro Analyst",
+      "score": 4,
+      "stance": "BULLISH",
+      "analysis": "India VIX at 14.5 is in the normal trading band. Breakouts follow through cleanly. NIFTY 50 broad market trend aligns with candidate direction."
+    },
+    {
+      "agent": "Fundamental Analyst",
+      "score": 0,
+      "stance": "NEUTRAL",
+      "analysis": "Fundamentals meet baseline institutional criteria."
+    },
+    {
+      "agent": "Technical Analyst",
+      "score": 6,
+      "stance": "BULLISH",
+      "analysis": "Trading +0.00% above intraday VWAP (bulls in institutional control). RSI at 52.0 shows pristine bullish momentum with ample room before overbought."
+    },
+    {
+      "agent": "Sentiment & Smart Money Analyst",
+      "score": 0,
+      "stance": "NEUTRAL",
+      "analysis": "Smart Money flows are balanced."
+    }
+  ],
+  "personas": [
+    {
+      "persona": "Warren Buffett",
+      "role": "Chairman & Value Anchor",
+      "badge": "badge-neutral",
+      "vote": "NEUTRAL",
+      "conviction": 55,
+      "core_quote": "The stock market is a no-called-strike game. You don't have to swing at everything.",
+      "argument": "RELIANCE appears fairly priced at \u20b91,000.00, but does not offer the fat margin of safety that Berkshire requires. I am content to sit on cash and wait for a truly fat pitch."
+    },
+    {
+      "persona": "Charlie Munger",
+      "role": "Vice Chairman & Chief Inversionist",
+      "badge": "badge-neutral",
+      "vote": "NEUTRAL",
+      "conviction": 60,
+      "core_quote": "It is remarkable how much long-term advantage people have gotten by trying to be consistently not stupid.",
+      "argument": "RELIANCE has too many conflicting signals. Trading fees, statutory STT friction, and uncertain direction turn this into a coin toss. If you don't have high conviction, doing nothing is the intelligent decision."
+    },
+    {
+      "persona": "Cathie Wood",
+      "role": "Innovation & Growth Champion",
+      "badge": "badge-neutral",
+      "vote": "NEUTRAL",
+      "conviction": 50,
+      "core_quote": "Without conviction in exponential growth, we preserve capital for high-velocity setups.",
+      "argument": "RELIANCE is consolidating in a neutral range. We require a decisive volume surge to participate."
+    },
+    {
+      "persona": "Michael Burry",
+      "role": "Contrarian & Asymmetric Risk Specialist",
+      "badge": "badge-neutral",
+      "vote": "NEUTRAL",
+      "conviction": 55,
+      "core_quote": "If there is no asymmetric payout structure, I do not gamble.",
+      "argument": "RELIANCE is currently priced within historical statistical parameters. No extreme mispricing detected."
+    }
+  ],
+  "risk_report": {
+    "risk_verdict": "RISK_APPROVED",
+    "action": "HOLD / SIT OUT",
+    "recommended_qty": 0,
+    "allocated_capital": 0.0,
+    "entry_px": 1000.0,
+    "stop_px": 1000.0,
+    "tp1_px": 1000.0,
+    "tp2_px": 1000.0,
+    "planned_net_risk": 0.0,
+    "risk_notes": "No capital deployed while committee is in HOLD / observation status."
+  },
+  "decision": {
+    "action": "HOLD / SIT OUT",
+    "conviction_pct": 90,
+    "net_score": 10,
+    "vote_counts": {
+      "bullish": 0,
+      "bearish": 0,
+      "neutral": 4
+    },
+    "entry_px": 1000.0,
+    "stop_px": 1000.0,
+    "tp1_px": 1000.0,
+    "tp2_px": 1000.0,
+    "recommended_qty": 0,
+    "allocated_capital": 0.0,
+    "allocated_currency": "INR",
+    "planned_net_risk": 0.0,
+    "risk_reward_ratio": null,
+    "dissent_overridden": "Divided committee (0 Bullish vs 0 Bearish). Fiduciary duty mandates sitting out.",
+    "executive_summary": "The Investment Committee concluded deliberations on RELIANCE with a Net Conviction Score of +10/100. Vote breakdown: 0 Bullish, 0 Bearish, 4 Neutral. Final Consensus Action: **HOLD / SIT OUT** (Conviction: 90%). ",
+    "transcript": [
+      {
+        "speaker": "Chief Analyst Desk",
+        "role": "Data Ingestion & Multi-Discipline Review",
+        "badge": "badge-info",
+        "sentiment": "NEUTRAL",
+        "text": "Dossier ready for RELIANCE. Technical Score: +6/10, Fundamental Score: +0/10, Macro VIX: 14.5."
+      },
+      {
+        "speaker": "Warren Buffett",
+        "role": "Chairman & Value Anchor",
+        "badge": "badge-neutral",
+        "sentiment": "NEUTRAL",
+        "text": "\"The stock market is a no-called-strike game. You don't have to swing at everything.\" \u2014 RELIANCE appears fairly priced at \u20b91,000.00, but does not offer the fat margin of safety that Berkshire requires. I am content to sit on cash and wait for a truly fat pitch."
+      },
+      {
+        "speaker": "Charlie Munger",
+        "role": "Vice Chairman & Chief Inversionist",
+        "badge": "badge-neutral",
+        "sentiment": "NEUTRAL",
+        "text": "\"It is remarkable how much long-term advantage people have gotten by trying to be consistently not stupid.\" \u2014 RELIANCE has too many conflicting signals. Trading fees, statutory STT friction, and uncertain direction turn this into a coin toss. If you don't have high conviction, doing nothing is the intelligent decision."
+      },
+      {
+        "speaker": "Cathie Wood",
+        "role": "Innovation & Growth Champion",
+        "badge": "badge-neutral",
+        "sentiment": "NEUTRAL",
+        "text": "\"Without conviction in exponential growth, we preserve capital for high-velocity setups.\" \u2014 RELIANCE is consolidating in a neutral range. We require a decisive volume surge to participate."
+      },
+      {
+        "speaker": "Michael Burry",
+        "role": "Contrarian & Asymmetric Risk Specialist",
+        "badge": "badge-neutral",
+        "sentiment": "NEUTRAL",
+        "text": "\"If there is no asymmetric payout structure, I do not gamble.\" \u2014 RELIANCE is currently priced within historical statistical parameters. No extreme mispricing detected."
+      },
+      {
+        "speaker": "Risk Manager",
+        "role": "Quantitative Risk & Position Sizing",
+        "badge": "badge-neutral",
+        "sentiment": "APPROVED",
+        "text": "No capital deployed while committee is in HOLD / observation status. Recommendation: 0 units @ \u20b91,000.00 | Stop: \u20b91,000.00 | Target: \u20b91,000.00."
+      },
+      {
+        "speaker": "Portfolio Manager (CIO)",
+        "role": "Investment Committee Chairman & Final Arbitrator",
+        "badge": "badge-neutral",
+        "sentiment": "HOLD / SIT OUT",
+        "text": "Consensus Order: HOLD / SIT OUT. Divided committee (0 Bullish vs 0 Bearish). Fiduciary duty mandates sitting out. Executive Directive: The Investment Committee concluded deliberations on RELIANCE with a Net Conviction Score of +10/100. Vote breakdown: 0 Bullish, 0 Bearish, 4 Neutral. Final Consensus Action: **HOLD / SIT OUT** (Conviction: 90%). "
+      }
+    ]
+  },
+  "execution_mode": "Autonomous Quantitative Personas"
+}

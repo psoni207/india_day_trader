@@ -1,0 +1,80 @@
+{
+  "symbol": "RELIANCE",
+  "side": "LONG",
+  "timestamp": "2026-11-07 00:39:35 IST",
+  "entry_px": 1000.0,
+  "stop_px": 990.0,
+  "target_px": 1020.0,
+  "overall_verdict": "DISQUALIFIED / PENDING",
+  "passed_stages": "1/7",
+  "stages": {
+    "1_orb": {
+      "title": "Stage 1: 15m Opening Range (09:15\u201309:30 IST)",
+      "status": "PENDING",
+      "headline": "Boundaries: \u20b9990.00 \u2014 \u20b91,000.00",
+      "metric": "Opening Session Forming",
+      "details": "Fewer than 3 opening candles detected for today's session."
+    },
+    "2_trigger": {
+      "title": "Stage 2: Technical Trigger (ORB + VWAP)",
+      "status": "FAIL",
+      "headline": "\u26aa Consolidating Inside Range (No Breakout)",
+      "metric": "Price: \u20b91,000.00 (ORB: \u20b9990.00\u2013\u20b91,000.00, VWAP: \u20b9995.00)",
+      "details": "Price is inside the 15m bracket. Waiting for expansion outside ORB boundaries."
+    },
+    "3_volume": {
+      "title": "Stage 3: Volume Surge Confirmation (RVOL)",
+      "status": "FAIL",
+      "headline": "\ud83d\udfe1 Sub-Threshold Volume (1.00x RVOL)",
+      "metric": "Relative Volume: 1.00x (Required: \u2265 1.10x)",
+      "details": "Volume is below the institutional surge threshold (risk of false breakout)."
+    },
+    "4_regime": {
+      "title": "Stage 4: Macro Regime & India VIX Guard",
+      "status": "FAIL",
+      "headline": "\ud83d\udd34 Market Regime BLOCKED: PASS",
+      "metric": "India VIX: 14.5 | NIFTY: None",
+      "details": "Market aligned: NIFTY +0.00%, VIX 14.50."
+    },
+    "5_earnings": {
+      "title": "Stage 5: 48-Hour Corporate Earnings Lockout",
+      "status": "FAIL",
+      "headline": "\ud83d\udd34 BLOCKED: TECHNICAL_FLOW",
+      "metric": "Corporate Results / Board Meeting within 48h",
+      "details": "Trading blocked to prevent binary overnight gap risk."
+    },
+    "6_monte_carlo": {
+      "title": "Stage 6: Monte Carlo 10,000 Bootstrap Edge",
+      "status": "CAUTION",
+      "headline": "\ud83d\udfe1 Empirical Simulation Fallback",
+      "metric": "Win Rate: 52.0% | Expected Return: +0.050 R (Estimated)",
+      "details": "Could not fetch 60-day 5m historical data for RELIANCE."
+    },
+    "7_sizer": {
+      "title": "Stage 7: Friction-Aware Position Sizer (Zerodha Cap)",
+      "status": "PASS",
+      "headline": "\ud83d\udfe2 Fully Sized Within \u20b9500 Loss Cap",
+      "metric": "Sized: 38 shares (\u20b938,000 Exposure)",
+      "details": "Planned Net Risk: \u20b9420.05 (incl. \u20b940.05 Zerodha fees)."
+    }
+  },
+  "smart_money_sentiment": "NEUTRAL",
+  "fundamental_grade": "UNKNOWN",
+  "order_payload": {
+    "status": "PASS",
+    "timestamp": "2026-11-07 00:39:35 IST",
+    "symbol": "RELIANCE",
+    "side": "LONG",
+    "entry_px": 1000.0,
+    "stop_px": 990.0,
+    "target_px": 1020.0,
+    "qty": 38,
+    "total_exposure": 38000.0,
+    "exposure_pct": 38.0,
+    "est_charges": 40.05,
+    "planned_net_risk": 420.05,
+    "planned_net_reward": 719.22,
+    "net_reward_risk_ratio": 1.71,
+    "eod_cutoff": "15:15 IST"
+  }
+}

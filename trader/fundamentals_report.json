@@ -1,0 +1,25 @@
+{
+  "symbol": "HDFCBANK",
+  "timestamp": "2026-11-06 15:15:56 IST",
+  "sector": "Financial Services",
+  "industry": "Banks - Regional",
+  "market_cap_cr": 1212129.53,
+  "grade": "GRADE A (INSTITUTIONAL PRIME)",
+  "verdict_color": "GREEN",
+  "summary": "Financially solid with strong margins and clean leverage. Excellent fundamental backing.",
+  "strengths": [
+    "Robust Operating Margins (38.48%)",
+    "Strong Revenue Momentum (+80.8%)"
+  ],
+  "risk_flags": [],
+  "metrics": {
+    "Operating Margin (%)": "38.48%",
+    "Net Profit Margin (%)": "26.53%",
+    "Quarterly Revenue Growth (%)": "80.8%",
+    "Quarterly Earnings Growth (%)": "21.3%",
+    "Debt-to-Equity (%)": "N/A (Bank/NBFC)",
+    "Return on Equity (%)": "11.0%",
+    "Trailing P/E": "17.17",
+    "Forward P/E": "12.55"
+  }
+}

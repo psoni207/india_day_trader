@@ -1,0 +1,113 @@
+{
+  "timestamp": "2026-11-08 17:16:21 IST",
+  "timeframe": "5m",
+  "usd_inr_rate": 86.5,
+  "status": "SUCCESS",
+  "data_feed": "Binance Spot Public REST (Instantaneous Sub-Second)",
+  "pairs": {
+    "BTC-USD": {
+      "symbol": "BTC-USD",
+      "display_name": "Bitcoin (BTC)",
+      "timeframe": "5m",
+      "strategy_mode": "5m Fast Momentum Scalp",
+      "price_usd": 75988.61,
+      "price_inr": 6573014.76,
+      "change_24h_pct": -0.04,
+      "high_24h": 76037.07,
+      "low_24h": 75571.08,
+      "volume_usd": 388448735.8429784,
+      "data_source": "Binance Spot (Zero-Delay Live)",
+      "feed_status": "\ud83d\udfe2 ZERO-DELAY SPOT",
+      "signal": "NO TRADE (VOLATILITY COMPRESSED)",
+      "score": 4,
+      "is_trade_permitted": false,
+      "trade_conviction": "NONE",
+      "filter_reason": "5m ATR ($25.1) is below $75 hurdle. Market is rangebound; high risk of spread drag ($15 XM spread).",
+      "badge_color": "GRAY",
+      "signals_list": [
+        "Fast 9/21 EMA Bullish Ribbon (5m Scalp)",
+        "Bullish Trend Ribbon (Price > EMA20 > EMA50)",
+        "Above 200 EMA (Macro Bullish)",
+        "Trading Above Intraday VWAP",
+        "Overbought Condition (RSI 73.0)",
+        "MACD Bullish Expansion"
+      ],
+      "indicators": {
+        "RSI": 73.0,
+        "VWAP": 75827.13,
+        "EMA 9 (Fast)": 75976.57,
+        "EMA 21 (Fast)": 75949.54,
+        "EMA 20": 75951.07,
+        "EMA 50": 75922.02,
+        "EMA 200": 75857.8,
+        "MACD": 24.79,
+        "MACD Signal": 17.03,
+        "ATR (14)": 25.06,
+        "Volatility %": 0.03
+      },
+      "trade_plan": {
+        "side": "NEUTRAL",
+        "entry_px": 75988.61,
+        "stop_px": 75722.65,
+        "target_1": 76307.76,
+        "target_2": 76520.53,
+        "risk_per_unit_usd": 265.96,
+        "risk_pct": 0.35,
+        "rr_tp1": 1.2,
+        "rr_tp2": 2.0
+      }
+    },
+    "ETH-USD": {
+      "symbol": "ETH-USD",
+      "display_name": "Ethereum (ETH)",
+      "timeframe": "5m",
+      "strategy_mode": "5m Fast Momentum Scalp",
+      "price_usd": 2240.47,
+      "price_inr": 193800.65,
+      "change_24h_pct": -0.26,
+      "high_24h": 2248.11,
+      "low_24h": 2223.15,
+      "volume_usd": 131666599.586011,
+      "data_source": "Binance Spot (Zero-Delay Live)",
+      "feed_status": "\ud83d\udfe2 ZERO-DELAY SPOT",
+      "signal": "NO TRADE (VOLATILITY COMPRESSED)",
+      "score": 4,
+      "is_trade_permitted": false,
+      "trade_conviction": "NONE",
+      "filter_reason": "5m ATR ($1.3) is below $4 hurdle. Market is rangebound; high risk of spread drag ($15 XM spread).",
+      "badge_color": "GRAY",
+      "signals_list": [
+        "Fast 9/21 EMA Bullish Ribbon (5m Scalp)",
+        "Bullish Trend Ribbon (Price > EMA20 > EMA50)",
+        "Above 200 EMA (Macro Bullish)",
+        "Trading Above Intraday VWAP",
+        "Overbought Condition (RSI 78.3)",
+        "MACD Bullish Expansion"
+      ],
+      "indicators": {
+        "RSI": 78.3,
+        "VWAP": 2234.63,
+        "EMA 9 (Fast)": 2239.7,
+        "EMA 21 (Fast)": 2238.44,
+        "EMA 20": 2238.51,
+        "EMA 50": 2237.6,
+        "EMA 200": 2236.2,
+        "MACD": 1.07,
+        "MACD Signal": 0.62,
+        "ATR (14)": 1.26,
+        "Volatility %": 0.06
+      },
+      "trade_plan": {
+        "side": "NEUTRAL",
+        "entry_px": 2240.47,
+        "stop_px": 2232.63,
+        "target_1": 2249.88,
+        "target_2": 2256.15,
+        "risk_per_unit_usd": 7.84,
+        "risk_pct": 0.35,
+        "rr_tp1": 1.2,
+        "rr_tp2": 2.0
+      }
+    }
+  }
+}

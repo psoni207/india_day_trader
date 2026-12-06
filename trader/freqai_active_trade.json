@@ -1,0 +1,24 @@
+{
+  "status": "WAITING_FOR_SIGNAL",
+  "last_closed_trade": {
+    "trade_id": "FREQAI-BTC-015",
+    "symbol": "BTCUSD",
+    "side": "LONG",
+    "lots": 0.05,
+    "entry_price": 76071.65,
+    "exit_price": 75830.82,
+    "margin_req_usd": 3.8,
+    "leverage": 1000,
+    "opened_at": "2026-11-06 00:39:40 IST",
+    "closed_at": "2026-11-06 23:54:01 IST",
+    "duration_min": 1394,
+    "gross_pnl_usd": -12.04,
+    "net_pnl_usd": -12.42,
+    "net_pnl_inr": -1074.33,
+    "roi_pct": -326.8,
+    "exit_reason": "STOP_LOSS_HIT",
+    "model_forecast": "FreqAI Forecast: +0.76% forward return (Confidence: 4.8x noise cushion)"
+  },
+  "cooldown_until": "2026-11-06 23:57:01 IST",
+  "last_updated": "2026-11-06 23:54:01 IST"
+}

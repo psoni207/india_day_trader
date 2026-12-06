@@ -1,0 +1,62 @@
+[
+  {
+    "timestamp": "2026-11-04 23:52:18 IST",
+    "symbol": "TATASTEEL",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 90,
+    "net_score": 10,
+    "entry_px": 1000.0,
+    "allocated_capital": 0.0
+  },
+  {
+    "timestamp": "2026-11-05 00:03:03 IST",
+    "symbol": "RELIANCE",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 94,
+    "net_score": 6,
+    "entry_px": NaN,
+    "allocated_capital": 0.0
+  },
+  {
+    "timestamp": "2026-11-05 00:03:23 IST",
+    "symbol": "RELIANCE",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 90,
+    "net_score": 10,
+    "entry_px": 1000.0,
+    "allocated_capital": 0.0
+  },
+  {
+    "timestamp": "2026-11-05 00:03:35 IST",
+    "symbol": "TRENT",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 94,
+    "net_score": 6,
+    "entry_px": NaN,
+    "allocated_capital": 0.0
+  },
+  {
+    "timestamp": "2026-11-05 00:06:56 IST",
+    "symbol": "TATAMOTORS",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 89,
+    "net_score": -11,
+    "entry_px": 1000.0,
+    "allocated_capital": 29000.0
+  },
+  {
+    "timestamp": "2026-11-05 13:14:56 IST",
+    "symbol": "RELIANCE",
+    "asset_class": "NSE_EQUITY_MIS",
+    "action": "HOLD / SIT OUT",
+    "conviction": 90,
+    "net_score": 10,
+    "entry_px": 1000.0,
+    "allocated_capital": 0.0
+  }
+]

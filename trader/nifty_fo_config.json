@@ -1,0 +1,12 @@
+{
+  "lot_size": 65,
+  "default_lots": 1,
+  "capital_inr": 50000.0,
+  "max_risk_per_trade_inr": 1500.0,
+  "auto_execute": false,
+  "sync_interval_sec": 10,
+  "sl_percent": 25.0,
+  "tp1_rr": 1.5,
+  "tp2_rr": 2.5,
+  "preferred_expiry": "weekly"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "WAITING_FOR_SIGNAL",
+  "last_closed_trade": {
+    "trade_id": "XM-BTC-013",
+    "symbol": "BTCUSD",
+    "side": "LONG",
+    "lots": 0.05,
+    "entry_px": 80530.0,
+    "exit_px": 80441.14,
+    "entry_time": "2026-11-05 04:04:19 IST",
+    "exit_time": "2026-11-05 15:53:15 IST",
+    "margin_used_usd": 4.03,
+    "gross_pnl_usd": -4.44,
+    "net_pnl_usd": -5.19,
+    "net_pnl_inr": -448.94,
+    "return_on_margin_pct": -128.8,
+    "exit_reason": "MANUAL_CLOSE",
+    "notes": "LONG closed via MANUAL_CLOSE (0.05 tokens @ 1:1000)"
+  },
+  "cooldown_until": "2026-11-05 15:53:45 IST",
+  "updated_at": "2026-11-05 15:53:15 IST"
+}

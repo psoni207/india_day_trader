@@ -1,0 +1,48 @@
+{
+  "gold": {
+    "status": "WAITING",
+    "last_closed": {
+      "status": "CLOSED",
+      "trade_id": "SCALP_GOLD_20261107_004020",
+      "asset": "GOLD",
+      "symbol": "XAUUSD",
+      "signal": "SELL (SHORT)",
+      "setup_name": "VWAP Compression Extension Fade",
+      "strategy": "VWAP Compression Extension Fade",
+      "entry_px": 4065.17,
+      "entry_price": 4065.17,
+      "stop_px": 4064.87,
+      "stop_loss": 4064.87,
+      "tp1_px": 4061.97,
+      "target_1": 4061.97,
+      "tp2_px": 4052.55,
+      "target_2": 4052.55,
+      "lot_size": 0.02,
+      "contract_qty": 0.02,
+      "live_px": 4069.31,
+      "live_pnl_usd": -0.08,
+      "live_pnl_inr": -7.0,
+      "is_breakeven_trailed": true,
+      "tp1_hit": true,
+      "opened_at": "2026-11-07 00:40:20 IST",
+      "thesis": "Price extended $12.62 above VWAP ($4052.55) in tight range. Fade back to VWAP.",
+      "exit_px": 4069.31,
+      "exit_price": 4069.31,
+      "exit_reason": "BREAKEVEN_STOP_HIT",
+      "final_pnl_usd": -0.08,
+      "final_pnl_inr": -7.0,
+      "net_pnl_usd": -0.08,
+      "net_pnl_inr": -7.0,
+      "closed_at": "2026-11-07 09:50:26 IST",
+      "result": "BREAKEVEN"
+    },
+    "cooldown_until": "2026-11-07T09:50:56.085155"
+  },
+  "bitcoin": {
+    "status": "WAITING"
+  },
+  "nifty": {
+    "status": "WAITING"
+  },
+  "last_sync": "2026-11-07 09:50:26 IST"
+}

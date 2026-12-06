@@ -1,0 +1,7 @@
+{
+  "auto_execute": true,
+  "sync_interval_sec": 10,
+  "max_daily_trades": 4,
+  "max_loss_trade": 500.0,
+  "cooldown_sec": 180
+}

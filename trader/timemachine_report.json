@@ -1,0 +1,22 @@
+{
+  "symbol": "HDFCBANK",
+  "side": "LONG",
+  "sessions_analyzed": 60,
+  "total_5m_bars_sampled": 4311,
+  "monte_carlo_10k": {
+    "iterations": 10000,
+    "target_hit_first_pct": 22.0,
+    "stop_hit_first_pct": 54.2,
+    "open_at_315pm_pct": 23.8,
+    "expected_value_R": 0.012,
+    "edge_verdict": "NEUTRAL / COIN FLIP"
+  },
+  "historical_60d_backtest": {
+    "total_occurrences": 37,
+    "target_hits": 7,
+    "stop_hits": 19,
+    "eod_exits": 9,
+    "historical_win_rate_pct": 18.9,
+    "historical_avg_R": 0.01
+  }
+}

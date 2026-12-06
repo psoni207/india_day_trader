@@ -1,0 +1,13 @@
+{
+  "capital_inr": 14792.36,
+  "capital_usd": 171.01,
+  "leverage": 1000,
+  "lot_size": 0.05,
+  "target_profit_inr": 1500.0,
+  "trade_style": "intraday_momentum",
+  "auto_execute": true,
+  "sync_interval_sec": 10,
+  "spread_usd": 15.0,
+  "trailing_tp1_be": true,
+  "timeframe": "5m"
+}

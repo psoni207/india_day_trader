@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-11-07 00:39:35 IST",
+  "valid": true,
+  "symbol": "RELIANCE",
+  "side": "LONG",
+  "setup_type": "ORB_15M",
+  "entry_px": 1300.0,
+  "stop_px": 1293.0,
+  "target_px": 1314.0,
+  "risk_per_share": 7.0,
+  "stop_pct": 0.54,
+  "rr_multiple": 2.0,
+  "eod_cutoff": "15:15 IST"
+}

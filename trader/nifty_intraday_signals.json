@@ -1,0 +1,18 @@
+{
+  "scan_time": "2026-11-08 16:43:47 IST",
+  "spot": 24986.4,
+  "active_signal": null,
+  "execution_ticket": null,
+  "signals": {
+    "ORB_15MIN": {
+      "signal": null
+    },
+    "SUPERTREND_RSI": {
+      "signal": null
+    },
+    "VWAP_EMA_CROSS": {
+      "signal": null
+    }
+  },
+  "strategies_scanned": 3
+}

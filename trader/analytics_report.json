@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-11-03 21:10:29 IST",
+  "total_trades": 5,
+  "wins": 4,
+  "losses": 1,
+  "win_rate_pct": 80.0,
+  "total_gross_pnl": 1582.86,
+  "total_charges_paid": 199.53,
+  "total_net_pnl": 1383.33,
+  "profit_factor": 20.11,
+  "expectancy_R": 0.654,
+  "max_drawdown_inr": 0.0,
+  "fee_drag_pct": "13.7%",
+  "setup_performance": {
+    "LONG": {
+      "trades": 5,
+      "win_rate": "80.0%",
+      "net_pnl": 1383.33,
+      "avg_R": 0.65
+    }
+  },
+  "exit_distribution": {
+    "MANUAL_UI_SQUAREOFF": 4,
+    "TARGET_2_HIT": 1
+  }
+}
